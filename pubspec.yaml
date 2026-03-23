@@ -1,0 +1,31 @@
+name: stock_signal_app
+description: NSE/BSE Stock Buy/Hold/Sell recommendation app using Support & Resistance analysis.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # HTTP client for Yahoo Finance API calls
+  http: ^1.2.0
+
+  # State management (optional — can swap for Provider/Riverpod)
+  # Using setState for simplicity in this prototype
+
+  # For storing API keys securely (optional, for production)
+  # flutter_secure_storage: ^9.0.0
+
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
